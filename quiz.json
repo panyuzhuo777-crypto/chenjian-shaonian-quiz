@@ -1,0 +1,1359 @@
+{
+  "quizTitle": "好劇好散推理館｜聚散電台｜《她在塵間遇見少年》角色頻率心測",
+  "subtitle": "訊號接入中。今夜，請把頻率調到那個盛夏。",
+  "brandText": {
+    "title": "好劇好散推理館",
+    "program": "聚散電台",
+    "english": "The Truth Frequency",
+    "slogan": "—— 今夜，真相屬於你。 ——",
+    "onAir": "ON AIR"
+  },
+  "sourceFiles": [
+    "她在塵間遇見少年資料/海报/封面.png",
+    "她在塵間遇見少年資料/海报/人物海报/何昭.png",
+    "她在塵間遇見少年資料/海报/人物海报/叶琼.png",
+    "她在塵間遇見少年資料/海报/人物海报/夏滢溪.png",
+    "她在塵間遇見少年資料/海报/人物海报/沈思忆.png",
+    "她在塵間遇見少年資料/海报/人物海报/陆太白.png",
+    "她在塵間遇見少年資料/海报/人物海报/杨晨霄.png",
+    "她在塵間遇見少年資料/人物剧本/何昭 .pdf",
+    "她在塵間遇見少年資料/人物剧本/叶琼 .pdf",
+    "她在塵間遇見少年資料/人物剧本/夏滢溪 .pdf",
+    "她在塵間遇見少年資料/人物剧本/沈思忆 .pdf",
+    "她在塵間遇見少年資料/人物剧本/陆太白 .pdf",
+    "她在塵間遇見少年資料/人物剧本/杨晨霄 .pdf",
+    "她在塵間遇見少年資料/主持人手册 完整版_副本.pdf",
+    "她在塵間遇見少年資料/第二幕机制技能+事件_副本.pdf",
+    "她在塵間遇見少年資料/乌梅子酱.m4a",
+    "她在塵間遇見少年資料/林子安anviolin - 刻在你心底的名字／小提琴純音樂版.mp3"
+  ],
+  "genderFlow": {
+    "needed": true,
+    "formalMode": "強制男女分流",
+    "reason": "主持人手冊標示角色配置為 3 男 3 女，且不建議反串。正式網頁版本採強制男女分流：玩家先選擇接收女角頻率或男角頻率，再只排序該組角色。",
+    "notIncluded": "正式版本不提供不分流探索；除非之後另行要求，否則不做全部角色一起計算的模式。",
+    "options": [
+      {
+        "id": "female",
+        "label": "接收女角頻率",
+        "roles": [
+          "xia_yingxi",
+          "shen_siyi",
+          "ye_qiong"
+        ]
+      },
+      {
+        "id": "male",
+        "label": "接收男角頻率",
+        "roles": [
+          "yang_chenxiao",
+          "he_zhao",
+          "lu_taibai"
+        ]
+      }
+    ]
+  },
+  "roles": [
+    {
+      "id": "xia_yingxi",
+      "roleName": "夏瀅溪",
+      "sourceName": "夏滢溪",
+      "gender": "female",
+      "coverImage": "assets/xia-yingxi.png",
+      "publicTags": [
+        "安靜細心",
+        "慢熱敏感",
+        "被照顧也會照顧人",
+        "音樂與日常感",
+        "渴望長大"
+      ],
+      "emotionKeywords": [
+        "耳機",
+        "汽水",
+        "安全角落",
+        "柔軟",
+        "被陽光接住"
+      ],
+      "attraction": "適合喜歡慢熱、細膩、日常陪伴與被溫柔拉回人群的玩家。",
+      "spoilerBoundary": "有劇透，不公開",
+      "resultDirection": "用安靜、耳機、汽水、慢慢長大的意象呈現她的柔軟與韌性，不提後段核心資訊。",
+      "maxScore": 18,
+      "minScore": -2,
+      "absoluteMaxScore": 36,
+      "absoluteMinScore": -2,
+      "resultText": "你接收到的是「夏瀅溪」的頻率。\n你看似安靜柔軟，其實比誰都渴望把自己慢慢養成能接住風的人。\n你習慣用耳機、沉默與細小的善意面對世界，卻總在有人把日常遞到你掌心時露出真正的自己。\n若故事重新開始，你也許仍會握住那瓶汽水，等一束陽光把你叫回人群。",
+      "shareText": "我在聚散電台測到了《她在塵間遇見少年》的「夏瀅溪」\n匹配度：{{matchPercent}}%\n\n我的情緒頻率已接入《她在塵間遇見少年》。\n你的頻率會接收到誰？\n\n好劇好散推理館｜The Truth Frequency\n—— 今夜，真相屬於你。 ——"
+    },
+    {
+      "id": "shen_siyi",
+      "roleName": "沈思憶",
+      "sourceName": "沈思忆",
+      "gender": "female",
+      "coverImage": "assets/shen-siyi.png",
+      "publicTags": [
+        "溫柔穩定",
+        "好學生",
+        "細心照看",
+        "理性共感",
+        "安靜承擔"
+      ],
+      "emotionKeywords": [
+        "棋盤",
+        "糕點",
+        "小狗",
+        "家",
+        "把人安放好"
+      ],
+      "attraction": "適合喜歡溫柔、可靠、會默默照看大家，也願意在混亂裡維持秩序的玩家。",
+      "spoilerBoundary": "有劇透，不公開",
+      "resultDirection": "用棋盤、照顧、穩定與把朋友放在心上的方向呈現，不提後期事件與告別。",
+      "maxScore": 18,
+      "minScore": -3,
+      "absoluteMaxScore": 36,
+      "absoluteMinScore": -3,
+      "resultText": "你接收到的是「沈思憶」的頻率。\n你看似溫柔穩定，其實心裡一直記得每個人沒有說出口的需要。\n你習慣用耐心、分寸與細緻的照看面對世界，卻總在朋友需要被接住時露出真正的自己。\n若故事重新開始，你也許仍會把棋子輕輕落下，替喧鬧的人群留一盞安穩的燈。",
+      "shareText": "我在聚散電台測到了《她在塵間遇見少年》的「沈思憶」\n匹配度：{{matchPercent}}%\n\n我的情緒頻率已接入《她在塵間遇見少年》。\n你的頻率會接收到誰？\n\n好劇好散推理館｜The Truth Frequency\n—— 今夜，真相屬於你。 ——"
+    },
+    {
+      "id": "ye_qiong",
+      "roleName": "葉瓊",
+      "sourceName": "叶琼",
+      "gender": "female",
+      "coverImage": "assets/ye-qiong.png",
+      "publicTags": [
+        "爽朗火爆",
+        "仗義護短",
+        "行動派",
+        "有原則",
+        "外剛內熱"
+      ],
+      "emotionKeywords": [
+        "紅色",
+        "花束",
+        "烤肉",
+        "保護",
+        "大聲說愛與不服"
+      ],
+      "attraction": "適合喜歡直球、保護朋友、敢愛敢吵、外表很硬但心很熱的玩家。",
+      "spoilerBoundary": "有劇透，不公開",
+      "resultDirection": "用紅色、花束、保護與熱烈行動呈現她的生命力，不提後段核心資訊。",
+      "maxScore": 18,
+      "minScore": -4,
+      "absoluteMaxScore": 36,
+      "absoluteMinScore": -4,
+      "resultText": "你接收到的是「葉瓊」的頻率。\n你看似火爆直接，其實總是第一個把重要的人護到身後。\n你習慣用行動、玩笑與一點不服輸面對世界，卻總在有人受委屈時露出真正的自己。\n若故事重新開始，你也許仍會穿過喧鬧人群，替朋友把那束花穩穩接住。",
+      "shareText": "我在聚散電台測到了《她在塵間遇見少年》的「葉瓊」\n匹配度：{{matchPercent}}%\n\n我的情緒頻率已接入《她在塵間遇見少年》。\n你的頻率會接收到誰？\n\n好劇好散推理館｜The Truth Frequency\n—— 今夜，真相屬於你。 ——"
+    },
+    {
+      "id": "yang_chenxiao",
+      "roleName": "楊晨霄",
+      "sourceName": "杨晨霄",
+      "gender": "male",
+      "coverImage": "assets/yang-chenxiao.png",
+      "publicTags": [
+        "遊戲宅",
+        "嘴碎活潑",
+        "用熱鬧藏細心",
+        "陪伴型",
+        "中二但真誠"
+      ],
+      "emotionKeywords": [
+        "遊戲機",
+        "動漫",
+        "包子",
+        "話題",
+        "把人拉回日常"
+      ],
+      "attraction": "適合喜歡用玩笑和陪伴照亮別人、看似很吵但其實非常敏感的玩家。",
+      "spoilerBoundary": "有劇透，不公開",
+      "resultDirection": "用遊戲、動漫、吵鬧陪伴和細心轉移悲傷呈現，不提後期核心事件。",
+      "maxScore": 18,
+      "minScore": -5,
+      "absoluteMaxScore": 36,
+      "absoluteMinScore": -5,
+      "resultText": "你接收到的是「楊晨霄」的頻率。\n你看似吵鬧中二，其實很怕在意的人又被世界留在原地。\n你習慣用遊戲、玩笑與說不完的話面對世界，卻總在察覺別人低落時露出真正的自己。\n若故事重新開始，你也許仍會按下開始鍵，把那個沉默的人一起帶進陽光裡。",
+      "shareText": "我在聚散電台測到了《她在塵間遇見少年》的「楊晨霄」\n匹配度：{{matchPercent}}%\n\n我的情緒頻率已接入《她在塵間遇見少年》。\n你的頻率會接收到誰？\n\n好劇好散推理館｜The Truth Frequency\n—— 今夜，真相屬於你。 ——"
+    },
+    {
+      "id": "he_zhao",
+      "roleName": "何昭",
+      "sourceName": "何昭",
+      "gender": "male",
+      "coverImage": "assets/he-zhao.png",
+      "publicTags": [
+        "陽光體育生",
+        "外向仗義",
+        "英雄感",
+        "衝動保護",
+        "朋友核心"
+      ],
+      "emotionKeywords": [
+        "陽光",
+        "球場",
+        "跑起來",
+        "講義氣",
+        "路見不平"
+      ],
+      "attraction": "適合喜歡熱血、講義氣、行動先於思考，但心裡有明亮英雄感的玩家。",
+      "spoilerBoundary": "有劇透，不公開",
+      "resultDirection": "用陽光、體育、英雄感與朋友義氣呈現，不提後段核心資訊。",
+      "maxScore": 18,
+      "minScore": -7,
+      "absoluteMaxScore": 36,
+      "absoluteMinScore": -7,
+      "resultText": "你接收到的是「何昭」的頻率。\n你看似灑脫莽撞，其實心裡一直有一個想把世界照亮的英雄夢。\n你習慣用奔跑、玩笑與路見不平的衝動面對世界，卻總在朋友需要你站出來時露出真正的自己。\n若故事重新開始，你也許仍會迎著太陽跑去，說一句兄弟在心中。",
+      "shareText": "我在聚散電台測到了《她在塵間遇見少年》的「何昭」\n匹配度：{{matchPercent}}%\n\n我的情緒頻率已接入《她在塵間遇見少年》。\n你的頻率會接收到誰？\n\n好劇好散推理館｜The Truth Frequency\n—— 今夜，真相屬於你。 ——"
+    },
+    {
+      "id": "lu_taibai",
+      "roleName": "陸太白",
+      "sourceName": "陆太白",
+      "gender": "male",
+      "coverImage": "assets/lu-taibai.png",
+      "publicTags": [
+        "書卷氣",
+        "克制內斂",
+        "笨拙真誠",
+        "理性溫柔",
+        "被朋友拉進世界"
+      ],
+      "emotionKeywords": [
+        "書頁",
+        "故事",
+        "在下唐突了",
+        "青山碧水",
+        "從書裡走出來"
+      ],
+      "attraction": "適合喜歡文氣、慢熱、看似疏離但願意為朋友學著走進世界的玩家。",
+      "spoilerBoundary": "有劇透，不公開",
+      "resultDirection": "用書本、故事、笨拙表達與走向世界呈現，不提後段核心資訊。",
+      "maxScore": 18,
+      "minScore": -10,
+      "absoluteMaxScore": 36,
+      "absoluteMinScore": -10,
+      "resultText": "你接收到的是「陸太白」的頻率。\n你看似文氣疏離，其實心裡藏著非常笨拙也非常鄭重的真誠。\n你習慣用書本、邏輯與斟酌過的語句面對世界，卻總在朋友把你拉進人群時露出真正的自己。\n若故事重新開始，你也許仍會合上書頁，陪那個熱烈的人去看更大的世界。",
+      "shareText": "我在聚散電台測到了《她在塵間遇見少年》的「陸太白」\n匹配度：{{matchPercent}}%\n\n我的情緒頻率已接入《她在塵間遇見少年》。\n你的頻率會接收到誰？\n\n好劇好散推理館｜The Truth Frequency\n—— 今夜，真相屬於你。 ——"
+    }
+  ],
+  "questions": {
+    "female": [
+      {
+        "id": "f1",
+        "question": "聚散電台掃到一段盛夏雜訊。人群開始喧鬧時，你更像哪一種女生頻率？",
+        "options": [
+          {
+            "id": "f1_a",
+            "text": "像葉瓊一樣先站起來：別吵了，有事衝我來。",
+            "score": {
+              "ye_qiong": 3,
+              "xia_yingxi": -1
+            },
+            "scoreReason": "直球護短與大姐頭感貼近葉瓊；和夏瀅溪的慢熱退避相反。"
+          },
+          {
+            "id": "f1_b",
+            "text": "像夏瀅溪一樣先退到角落，戴上耳機讓自己安定下來。",
+            "score": {
+              "xia_yingxi": 3,
+              "ye_qiong": -1
+            },
+            "scoreReason": "角落、耳機與自我安放貼近夏瀅溪；不太像葉瓊的正面出擊。"
+          },
+          {
+            "id": "f1_c",
+            "text": "像沈思憶一樣先看誰情緒不對，再慢慢把場面穩住。",
+            "score": {
+              "shen_siyi": 3,
+              "ye_qiong": 1
+            },
+            "scoreReason": "細心觀察與穩住場面貼近沈思憶；葉瓊也有保護人的方向。"
+          },
+          {
+            "id": "f1_d",
+            "text": "先陪在朋友身邊，不搶話，但讓對方知道我在。",
+            "score": {
+              "xia_yingxi": 2,
+              "shen_siyi": 2
+            },
+            "scoreReason": "安靜陪伴與低調照顧同時貼近夏瀅溪與沈思憶。"
+          }
+        ]
+      },
+      {
+        "id": "f2",
+        "question": "如果朋友突然沉默，你會怎麼接近她？",
+        "options": [
+          {
+            "id": "f2_a",
+            "text": "先遞飲料或小點心，不追問，等她願意說。",
+            "score": {
+              "xia_yingxi": 2,
+              "shen_siyi": 3
+            },
+            "scoreReason": "日常照顧與不逼問貼近沈思憶，也符合夏瀅溪對溫柔陪伴的感受。"
+          },
+          {
+            "id": "f2_b",
+            "text": "直接問誰惹你了，我去跟他講清楚。",
+            "score": {
+              "ye_qiong": 3,
+              "shen_siyi": -1
+            },
+            "scoreReason": "直球保護與行動派最像葉瓊；沈思憶更偏先安撫。"
+          },
+          {
+            "id": "f2_c",
+            "text": "坐到她旁邊分享一首歌，讓她不用一個人待著。",
+            "score": {
+              "xia_yingxi": 3,
+              "shen_siyi": 1
+            },
+            "scoreReason": "音樂與靜靜陪伴貼近夏瀅溪，也帶一點沈思憶的安放感。"
+          },
+          {
+            "id": "f2_d",
+            "text": "幫她把事情一件件理順，告訴她不用急。",
+            "score": {
+              "shen_siyi": 3,
+              "xia_yingxi": 1
+            },
+            "scoreReason": "耐心整理與穩定感最貼近沈思憶。"
+          }
+        ]
+      },
+      {
+        "id": "f3",
+        "question": "朋友之間吵起來時，你最自然的位置是？",
+        "options": [
+          {
+            "id": "f3_a",
+            "text": "站到被欺負的人前面，先把氣勢撐起來。",
+            "score": {
+              "ye_qiong": 3,
+              "xia_yingxi": -1
+            },
+            "scoreReason": "保護與氣勢是葉瓊的核心；夏瀅溪較不主動站到衝突前線。"
+          },
+          {
+            "id": "f3_b",
+            "text": "站在中間勸架，先讓大家都冷靜。",
+            "score": {
+              "shen_siyi": 3,
+              "ye_qiong": -1
+            },
+            "scoreReason": "調停與穩定貼近沈思憶；葉瓊較常直接處理問題。"
+          },
+          {
+            "id": "f3_c",
+            "text": "不太會吵，但會記得誰剛剛真的難過了。",
+            "score": {
+              "xia_yingxi": 3,
+              "shen_siyi": 1
+            },
+            "scoreReason": "敏感記住情緒貼近夏瀅溪，也有沈思憶的細膩。"
+          },
+          {
+            "id": "f3_d",
+            "text": "嘴上很兇，其實只是怕朋友吃虧。",
+            "score": {
+              "ye_qiong": 3,
+              "shen_siyi": 1
+            },
+            "scoreReason": "外硬內熱、護短照顧貼近葉瓊。"
+          }
+        ]
+      },
+      {
+        "id": "f4",
+        "question": "長大這件事，最容易戳中你的哪一點？",
+        "options": [
+          {
+            "id": "f4_a",
+            "text": "怕熟悉的人散開，所以很珍惜每次相聚。",
+            "score": {
+              "xia_yingxi": 3,
+              "shen_siyi": 1
+            },
+            "scoreReason": "對失散與陪伴的敏感貼近夏瀅溪。"
+          },
+          {
+            "id": "f4_b",
+            "text": "怕自己不夠可靠，所以習慣先把別人照顧好。",
+            "score": {
+              "shen_siyi": 3,
+              "ye_qiong": 1
+            },
+            "scoreReason": "可靠與照顧人貼近沈思憶，也略合葉瓊。"
+          },
+          {
+            "id": "f4_c",
+            "text": "怕重要的人被欺負，所以要讓自己更強。",
+            "score": {
+              "ye_qiong": 3,
+              "shen_siyi": -1
+            },
+            "scoreReason": "保護欲與變強動機最貼近葉瓊。"
+          },
+          {
+            "id": "f4_d",
+            "text": "怕被期待推著走，但也想慢慢成為自己的樣子。",
+            "score": {
+              "xia_yingxi": 2,
+              "shen_siyi": 2
+            },
+            "scoreReason": "慢慢長大和自我整理貼近夏瀅溪、沈思憶。"
+          }
+        ]
+      },
+      {
+        "id": "f5",
+        "question": "如果只能留下青春裡的一件信物，你會選？",
+        "options": [
+          {
+            "id": "f5_a",
+            "text": "耳機、汽水，和某個放學路上的小小等候。",
+            "score": {
+              "xia_yingxi": 3,
+              "shen_siyi": 1
+            },
+            "scoreReason": "耳機、汽水和日常等待是夏瀅溪強訊號。"
+          },
+          {
+            "id": "f5_b",
+            "text": "棋盤、糕點，或一份被好好照顧過的心意。",
+            "score": {
+              "shen_siyi": 3,
+              "xia_yingxi": 1
+            },
+            "scoreReason": "棋盤與細緻照看貼近沈思憶。"
+          },
+          {
+            "id": "f5_c",
+            "text": "一點紅色、一束花，或穿上就有底氣的外套。",
+            "score": {
+              "ye_qiong": 3,
+              "xia_yingxi": 1
+            },
+            "scoreReason": "紅色、花束與底氣貼近葉瓊。"
+          },
+          {
+            "id": "f5_d",
+            "text": "一張合照，最好所有人都在，吵也沒關係。",
+            "score": {
+              "ye_qiong": 2,
+              "shen_siyi": 2,
+              "xia_yingxi": 1
+            },
+            "scoreReason": "群體感和朋友羈絆三位女角皆有，但更偏葉瓊與沈思憶。"
+          }
+        ]
+      },
+      {
+        "id": "f6",
+        "question": "在女生頻道裡，你最像哪種存在？",
+        "options": [
+          {
+            "id": "f6_a",
+            "text": "大姐頭：我可以兇，但我一定護著你。",
+            "score": {
+              "ye_qiong": 3,
+              "xia_yingxi": -1
+            },
+            "scoreReason": "大姐頭和護短是葉瓊強辨識點。"
+          },
+          {
+            "id": "f6_b",
+            "text": "安靜被照顧的人：我不一定說，但我都記得。",
+            "score": {
+              "xia_yingxi": 3,
+              "ye_qiong": -1
+            },
+            "scoreReason": "被照顧、慢熱和記住善意貼近夏瀅溪。"
+          },
+          {
+            "id": "f6_c",
+            "text": "溫柔後勤：誰餓了、誰不舒服，我會注意。",
+            "score": {
+              "shen_siyi": 3,
+              "xia_yingxi": 1
+            },
+            "scoreReason": "細心照顧與後勤感貼近沈思憶。"
+          },
+          {
+            "id": "f6_d",
+            "text": "朋友黏合劑：我希望大家都不要落單。",
+            "score": {
+              "shen_siyi": 2,
+              "ye_qiong": 2,
+              "xia_yingxi": 1
+            },
+            "scoreReason": "維繫群體與照看朋友三位皆有，偏沈思憶和葉瓊。"
+          }
+        ]
+      },
+      {
+        "id": "f7",
+        "question": "如果喜歡或在意一個人，你會怎麼表現？",
+        "options": [
+          {
+            "id": "f7_a",
+            "text": "我會先照顧好對方的身體和情緒。",
+            "score": {
+              "shen_siyi": 3,
+              "xia_yingxi": 1
+            },
+            "scoreReason": "實際照顧與穩定陪伴貼近沈思憶。"
+          },
+          {
+            "id": "f7_b",
+            "text": "我會嘴硬，但行動比誰都快。",
+            "score": {
+              "ye_qiong": 3,
+              "shen_siyi": -1
+            },
+            "scoreReason": "嘴硬行動派貼近葉瓊。"
+          },
+          {
+            "id": "f7_c",
+            "text": "我會慢慢靠近，不想造成對方負擔。",
+            "score": {
+              "xia_yingxi": 3,
+              "shen_siyi": 1
+            },
+            "scoreReason": "慢熱、克制與低壓陪伴貼近夏瀅溪。"
+          },
+          {
+            "id": "f7_d",
+            "text": "我會希望彼此一起變好，但不想失去原本的自己。",
+            "score": {
+              "xia_yingxi": 2,
+              "shen_siyi": 2,
+              "ye_qiong": 1
+            },
+            "scoreReason": "成長與關係平衡三位皆有，偏夏瀅溪與沈思憶。"
+          }
+        ]
+      },
+      {
+        "id": "f8",
+        "question": "壓力逼近時，你比較像？",
+        "options": [
+          {
+            "id": "f8_a",
+            "text": "先安靜完成自己的部分，不想拖累別人。",
+            "score": {
+              "xia_yingxi": 3,
+              "shen_siyi": 1
+            },
+            "scoreReason": "安靜承擔與怕拖累貼近夏瀅溪。"
+          },
+          {
+            "id": "f8_b",
+            "text": "把事情拆成清單，照顧好大家也照顧好進度。",
+            "score": {
+              "shen_siyi": 3,
+              "ye_qiong": 1
+            },
+            "scoreReason": "清單、秩序和照顧貼近沈思憶。"
+          },
+          {
+            "id": "f8_c",
+            "text": "煩就煩，先吃點好的，明天再繼續打。",
+            "score": {
+              "ye_qiong": 3,
+              "xia_yingxi": 1
+            },
+            "scoreReason": "爽朗、抗壓和生活感貼近葉瓊。"
+          },
+          {
+            "id": "f8_d",
+            "text": "我會忍住情緒，但希望有人看懂我其實不太好。",
+            "score": {
+              "xia_yingxi": 2,
+              "shen_siyi": 2
+            },
+            "scoreReason": "收起脆弱和希望被理解貼近夏瀅溪、沈思憶。"
+          }
+        ]
+      },
+      {
+        "id": "f9",
+        "question": "如果只能守住一種關係頻率，你最想守住？",
+        "options": [
+          {
+            "id": "f9_a",
+            "text": "有人照顧我，也讓我慢慢學會照顧別人。",
+            "score": {
+              "xia_yingxi": 3,
+              "shen_siyi": 1
+            },
+            "scoreReason": "被照顧到學會回應貼近夏瀅溪。"
+          },
+          {
+            "id": "f9_b",
+            "text": "朋友受委屈時，永遠有人第一個衝出來。",
+            "score": {
+              "ye_qiong": 3,
+              "shen_siyi": -1
+            },
+            "scoreReason": "第一個衝出來是葉瓊強訊號。"
+          },
+          {
+            "id": "f9_c",
+            "text": "大家都可以被好好安放，不必假裝沒事。",
+            "score": {
+              "shen_siyi": 3,
+              "xia_yingxi": 1
+            },
+            "scoreReason": "安放與允許脆弱貼近沈思憶。"
+          },
+          {
+            "id": "f9_d",
+            "text": "吵吵鬧鬧也沒關係，只要還在彼此身邊。",
+            "score": {
+              "ye_qiong": 2,
+              "xia_yingxi": 2,
+              "shen_siyi": 1
+            },
+            "scoreReason": "吵鬧中的陪伴偏葉瓊，也貼近夏瀅溪對相聚的珍惜。"
+          }
+        ]
+      },
+      {
+        "id": "f10",
+        "question": "班級頻道忽然斷線，需要有人出來主持局面。你會怎麼做？",
+        "options": [
+          {
+            "id": "f10_a",
+            "text": "像大姐頭一樣拍板：誰也別慌，我先把人顧好。",
+            "score": {
+              "ye_qiong": 3,
+              "xia_yingxi": -1
+            },
+            "scoreReason": "大姐頭、保護與照顧人強烈貼近葉瓊。"
+          },
+          {
+            "id": "f10_b",
+            "text": "先確認誰沒吃飯、誰不舒服，其他等等再說。",
+            "score": {
+              "shen_siyi": 3,
+              "xia_yingxi": 1,
+              "ye_qiong": 1
+            },
+            "scoreReason": "細心後勤與照顧身體最貼近沈思憶。"
+          },
+          {
+            "id": "f10_c",
+            "text": "我可能不會指揮，但會乖乖被照顧，也把這份好記住。",
+            "score": {
+              "xia_yingxi": 3,
+              "ye_qiong": -1
+            },
+            "scoreReason": "被照顧、慢熱和記住善意貼近夏瀅溪。"
+          },
+          {
+            "id": "f10_d",
+            "text": "我會把大家拉成一個小隊，誰都不能落下。",
+            "score": {
+              "ye_qiong": 2,
+              "shen_siyi": 2
+            },
+            "scoreReason": "組織群體和守住朋友，貼近葉瓊與沈思憶。"
+          }
+        ]
+      },
+      {
+        "id": "f11",
+        "question": "訊號裡跑進一隻親人的小狗，你第一反應是？",
+        "options": [
+          {
+            "id": "f11_a",
+            "text": "蹲下摸摸牠，先確認牠餓不餓、冷不冷。",
+            "score": {
+              "shen_siyi": 3,
+              "xia_yingxi": 2
+            },
+            "scoreReason": "溫柔照看與小狗日常最貼近沈思憶，也符合夏瀅溪的柔軟。"
+          },
+          {
+            "id": "f11_b",
+            "text": "嘴上說麻煩，手上已經開始找吃的和水。",
+            "score": {
+              "ye_qiong": 3,
+              "shen_siyi": 1
+            },
+            "scoreReason": "口嫌體正直的照顧貼近葉瓊。"
+          },
+          {
+            "id": "f11_c",
+            "text": "我會有點怕，但如果牠靠過來，我會慢慢接受。",
+            "score": {
+              "xia_yingxi": 3,
+              "shen_siyi": 1
+            },
+            "scoreReason": "慢慢靠近、柔軟接受貼近夏瀅溪。"
+          },
+          {
+            "id": "f11_d",
+            "text": "我會拉著大家一起照顧牠，牠也是我們的一員。",
+            "score": {
+              "shen_siyi": 2,
+              "ye_qiong": 2,
+              "xia_yingxi": 1
+            },
+            "scoreReason": "小狗線與群體照顧兼具沈思憶的溫柔和葉瓊的守護。"
+          }
+        ]
+      },
+      {
+        "id": "f12",
+        "question": "期末前的自習室只剩一盞燈，你比較像哪種人？",
+        "options": [
+          {
+            "id": "f12_a",
+            "text": "我會安靜照自己的節奏做完，不想拖累別人。",
+            "score": {
+              "xia_yingxi": 3,
+              "shen_siyi": 1
+            },
+            "scoreReason": "安靜、怕拖累與自我消化貼近夏瀅溪。"
+          },
+          {
+            "id": "f12_b",
+            "text": "把重點整理好，也順手照顧旁邊的人。",
+            "score": {
+              "shen_siyi": 3,
+              "xia_yingxi": 1
+            },
+            "scoreReason": "好學生、整理與照顧貼近沈思憶。"
+          },
+          {
+            "id": "f12_c",
+            "text": "我不一定會，但我能找對人、問到底，絕不裝懂。",
+            "score": {
+              "ye_qiong": 3,
+              "xia_yingxi": 1
+            },
+            "scoreReason": "不服輸又願意請教貼近葉瓊。"
+          },
+          {
+            "id": "f12_d",
+            "text": "讀書可以，但我更想和朋友一起看見更大的世界。",
+            "score": {
+              "ye_qiong": 2,
+              "xia_yingxi": 2,
+              "shen_siyi": 1
+            },
+            "scoreReason": "書本之外的世界和朋友並肩，偏葉瓊與夏瀅溪。"
+          }
+        ]
+      }
+    ],
+    "male": [
+      {
+        "id": "m1",
+        "question": "聚散電台掃到一段盛夏雜訊。人群開始喧鬧時，你更像哪一種男生頻率？",
+        "options": [
+          {
+            "id": "m1_a",
+            "text": "像何昭一樣先站起來：兄弟在心中，有事我來。",
+            "score": {
+              "he_zhao": 3,
+              "lu_taibai": -1
+            },
+            "scoreReason": "熱血扛事與老大哥感貼近何昭；陸太白較少第一時間出頭。"
+          },
+          {
+            "id": "m1_b",
+            "text": "像陸太白一樣先觀察，再用比較穩的方式開口。",
+            "score": {
+              "lu_taibai": 3,
+              "he_zhao": -1
+            },
+            "scoreReason": "觀察、克制與斟酌貼近陸太白。"
+          },
+          {
+            "id": "m1_c",
+            "text": "像楊晨霄一樣丟個笑話或遊戲，把氣氛拉回來。",
+            "score": {
+              "yang_chenxiao": 3,
+              "lu_taibai": -1
+            },
+            "scoreReason": "玩笑、遊戲和救氣氛貼近楊晨霄。"
+          },
+          {
+            "id": "m1_d",
+            "text": "先確認大家是不是都還好，再決定下一步。",
+            "score": {
+              "lu_taibai": 2,
+              "he_zhao": 1,
+              "yang_chenxiao": 1
+            },
+            "scoreReason": "穩住局面偏陸太白，也有何昭和楊晨霄對朋友的在意。"
+          }
+        ]
+      },
+      {
+        "id": "m2",
+        "question": "有人在頻道裡沉默了很久，你會怎麼靠近？",
+        "options": [
+          {
+            "id": "m2_a",
+            "text": "直接拍肩：走，出去跑一圈或吃點東西。",
+            "score": {
+              "he_zhao": 3,
+              "yang_chenxiao": 1
+            },
+            "scoreReason": "直接、身體行動和老大哥式靠近貼近何昭。"
+          },
+          {
+            "id": "m2_b",
+            "text": "開始講新遊戲、新動漫或奇怪話題，讓他忍不住回你。",
+            "score": {
+              "yang_chenxiao": 3,
+              "he_zhao": 1,
+              "lu_taibai": -1
+            },
+            "scoreReason": "用話題和熱鬧靠近是楊晨霄強訊號。"
+          },
+          {
+            "id": "m2_c",
+            "text": "先不打擾，等他願意說時再認真聽。",
+            "score": {
+              "lu_taibai": 3,
+              "yang_chenxiao": -1
+            },
+            "scoreReason": "安靜、尊重距離和傾聽貼近陸太白。"
+          },
+          {
+            "id": "m2_d",
+            "text": "幫他把問題理一理，能做的先做。",
+            "score": {
+              "lu_taibai": 2,
+              "he_zhao": 1
+            },
+            "scoreReason": "實際解題與穩定支援貼近陸太白，也有何昭的幫忙感。"
+          }
+        ]
+      },
+      {
+        "id": "m3",
+        "question": "朋友之間起爭執時，你最自然的位置是？",
+        "options": [
+          {
+            "id": "m3_a",
+            "text": "先站出來擋在前面，別人怎麼說我都扛。",
+            "score": {
+              "he_zhao": 3,
+              "lu_taibai": -1
+            },
+            "scoreReason": "扛事、出頭與英雄感貼近何昭。"
+          },
+          {
+            "id": "m3_b",
+            "text": "負責拱火又救場，讓大家吵完還能笑。",
+            "score": {
+              "yang_chenxiao": 3,
+              "he_zhao": 1
+            },
+            "scoreReason": "吵鬧中的氣氛控制貼近楊晨霄。"
+          },
+          {
+            "id": "m3_c",
+            "text": "試著講道理，雖然可能講得太文青。",
+            "score": {
+              "lu_taibai": 3,
+              "yang_chenxiao": -1
+            },
+            "scoreReason": "文青式說理與克制貼近陸太白。"
+          },
+          {
+            "id": "m3_d",
+            "text": "把爭執變成比賽，輸贏定了就翻篇。",
+            "score": {
+              "he_zhao": 2,
+              "yang_chenxiao": 2
+            },
+            "scoreReason": "比賽、遊戲化和行動解法貼近何昭與楊晨霄。"
+          }
+        ]
+      },
+      {
+        "id": "m4",
+        "question": "長大這件事，最容易戳中你的哪一點？",
+        "options": [
+          {
+            "id": "m4_a",
+            "text": "怕自己不夠強，不能保護想保護的人。",
+            "score": {
+              "he_zhao": 3,
+              "yang_chenxiao": 1
+            },
+            "scoreReason": "變強與保護貼近何昭。"
+          },
+          {
+            "id": "m4_b",
+            "text": "怕熱鬧散了，又回到一個人的房間。",
+            "score": {
+              "yang_chenxiao": 3,
+              "lu_taibai": 1
+            },
+            "scoreReason": "熱鬧背後的孤單貼近楊晨霄，也略合陸太白。"
+          },
+          {
+            "id": "m4_c",
+            "text": "怕自己只會照著期待走，忘了書外的世界。",
+            "score": {
+              "lu_taibai": 3,
+              "he_zhao": -1
+            },
+            "scoreReason": "書本、期待與自我尋找貼近陸太白。"
+          },
+          {
+            "id": "m4_d",
+            "text": "怕朋友走遠，但嘴上還是裝得很輕鬆。",
+            "score": {
+              "yang_chenxiao": 2,
+              "he_zhao": 2
+            },
+            "scoreReason": "用輕鬆掩飾不安貼近楊晨霄，也有何昭的外放。"
+          }
+        ]
+      },
+      {
+        "id": "m5",
+        "question": "如果只能留下青春裡的一件信物，你會選？",
+        "options": [
+          {
+            "id": "m5_a",
+            "text": "一雙球鞋、一段跑道，或一枚象徵努力的獎牌。",
+            "score": {
+              "he_zhao": 3,
+              "yang_chenxiao": 1
+            },
+            "scoreReason": "球鞋、跑道與獎牌最貼近何昭。"
+          },
+          {
+            "id": "m5_b",
+            "text": "一台遊戲機，最好還能和朋友雙人通關。",
+            "score": {
+              "yang_chenxiao": 3,
+              "he_zhao": 1,
+              "lu_taibai": -1
+            },
+            "scoreReason": "遊戲機與雙人通關是楊晨霄強訊號。"
+          },
+          {
+            "id": "m5_c",
+            "text": "一本舊書、一頁筆記，或一個還沒講完的故事。",
+            "score": {
+              "lu_taibai": 3,
+              "yang_chenxiao": -1
+            },
+            "scoreReason": "書本、筆記、故事貼近陸太白。"
+          },
+          {
+            "id": "m5_d",
+            "text": "一張所有人都在的合照，最好旁邊還有人吵架。",
+            "score": {
+              "he_zhao": 2,
+              "yang_chenxiao": 2,
+              "lu_taibai": 1
+            },
+            "scoreReason": "群體感三位皆有，偏何昭與楊晨霄的熱鬧。"
+          }
+        ]
+      },
+      {
+        "id": "m6",
+        "question": "在男生頻道裡，你最像哪種存在？",
+        "options": [
+          {
+            "id": "m6_a",
+            "text": "幫主老大哥：我不一定最會讀書，但我罩你。",
+            "score": {
+              "he_zhao": 3,
+              "lu_taibai": -1
+            },
+            "scoreReason": "幫主、老大哥與罩朋友貼近何昭。"
+          },
+          {
+            "id": "m6_b",
+            "text": "遊戲軍師：氣氛冷了，就由我開一局。",
+            "score": {
+              "yang_chenxiao": 3,
+              "lu_taibai": -1
+            },
+            "scoreReason": "遊戲與氣氛引擎貼近楊晨霄。"
+          },
+          {
+            "id": "m6_c",
+            "text": "學霸文青：我可能慢半拍，但我會把重點講清楚。",
+            "score": {
+              "lu_taibai": 3,
+              "he_zhao": -1
+            },
+            "scoreReason": "學霸、文青與慢熱講解貼近陸太白。"
+          },
+          {
+            "id": "m6_d",
+            "text": "兄弟黏合劑：誰掉隊了，我都會想辦法拉回來。",
+            "score": {
+              "he_zhao": 2,
+              "yang_chenxiao": 2,
+              "lu_taibai": 1
+            },
+            "scoreReason": "兄弟群體感三位皆有，偏何昭與楊晨霄。"
+          }
+        ]
+      },
+      {
+        "id": "m7",
+        "question": "如果喜歡或在意一個人，你會怎麼表現？",
+        "options": [
+          {
+            "id": "m7_a",
+            "text": "靠近、陪伴、保護，話不一定漂亮但人一定在。",
+            "score": {
+              "he_zhao": 3,
+              "yang_chenxiao": 1
+            },
+            "scoreReason": "直球陪伴與保護貼近何昭。"
+          },
+          {
+            "id": "m7_b",
+            "text": "每天分享新話題，把對方拉進我的世界。",
+            "score": {
+              "yang_chenxiao": 3,
+              "lu_taibai": -1
+            },
+            "scoreReason": "話題、遊戲與拉人進世界貼近楊晨霄。"
+          },
+          {
+            "id": "m7_c",
+            "text": "藏在筆記、攻略和實際行動裡，不太會明說。",
+            "score": {
+              "lu_taibai": 3,
+              "yang_chenxiao": -1
+            },
+            "scoreReason": "不擅明說但實際付出貼近陸太白。"
+          },
+          {
+            "id": "m7_d",
+            "text": "會努力變好，至少不要讓對方失望。",
+            "score": {
+              "lu_taibai": 2,
+              "he_zhao": 2
+            },
+            "scoreReason": "自我要求和成長貼近陸太白與何昭。"
+          }
+        ]
+      },
+      {
+        "id": "m8",
+        "question": "壓力逼近時，你通常如何調整頻率？",
+        "options": [
+          {
+            "id": "m8_a",
+            "text": "去運動、去流汗，讓身體先替腦袋做決定。",
+            "score": {
+              "he_zhao": 3,
+              "lu_taibai": -1
+            },
+            "scoreReason": "身體行動與運動解壓貼近何昭。"
+          },
+          {
+            "id": "m8_b",
+            "text": "開玩笑、打遊戲，先把壓力變得沒那麼可怕。",
+            "score": {
+              "yang_chenxiao": 3,
+              "lu_taibai": -1
+            },
+            "scoreReason": "用玩笑和遊戲消化壓力貼近楊晨霄。"
+          },
+          {
+            "id": "m8_c",
+            "text": "回到書本和計畫裡，一步一步處理。",
+            "score": {
+              "lu_taibai": 3,
+              "he_zhao": -1
+            },
+            "scoreReason": "書本、計畫與理性處理貼近陸太白。"
+          },
+          {
+            "id": "m8_d",
+            "text": "找兄弟聊兩句，嘴硬也要有人在場。",
+            "score": {
+              "he_zhao": 2,
+              "yang_chenxiao": 2
+            },
+            "scoreReason": "兄弟陪伴和嘴硬外放貼近何昭與楊晨霄。"
+          }
+        ]
+      },
+      {
+        "id": "m9",
+        "question": "如果只能守住一種關係頻率，你最想守住？",
+        "options": [
+          {
+            "id": "m9_a",
+            "text": "兄弟有事時，永遠有人第一個站出來。",
+            "score": {
+              "he_zhao": 3,
+              "yang_chenxiao": 1
+            },
+            "scoreReason": "第一個站出來是何昭強訊號。"
+          },
+          {
+            "id": "m9_b",
+            "text": "無聊遊戲也有人陪你玩，哪怕嘴上嫌棄。",
+            "score": {
+              "yang_chenxiao": 3,
+              "lu_taibai": 1
+            },
+            "scoreReason": "遊戲陪伴與熱鬧日常貼近楊晨霄。"
+          },
+          {
+            "id": "m9_c",
+            "text": "有人願意聽你把故事講完。",
+            "score": {
+              "lu_taibai": 3,
+              "yang_chenxiao": -1
+            },
+            "scoreReason": "故事與被傾聽貼近陸太白。"
+          },
+          {
+            "id": "m9_d",
+            "text": "大家各自長大，但回頭還認得彼此。",
+            "score": {
+              "lu_taibai": 2,
+              "he_zhao": 2,
+              "yang_chenxiao": 1
+            },
+            "scoreReason": "長大與重逢的群像頻率三位皆有。"
+          }
+        ]
+      },
+      {
+        "id": "m10",
+        "question": "班級頻道忽然斷線，需要有人出來主持局面。你會怎麼做？",
+        "options": [
+          {
+            "id": "m10_a",
+            "text": "自封幫主或隊長，先把大家喊起來再說。",
+            "score": {
+              "he_zhao": 3,
+              "lu_taibai": -1
+            },
+            "scoreReason": "號召、老大哥與幫主感最貼近何昭。"
+          },
+          {
+            "id": "m10_b",
+            "text": "先整理筆記和攻略，讓每個人知道下一步。",
+            "score": {
+              "lu_taibai": 3,
+              "he_zhao": -1
+            },
+            "scoreReason": "學霸、文青、攻略式整理強烈貼近陸太白。"
+          },
+          {
+            "id": "m10_c",
+            "text": "用遊戲規則重啟場面，誰都別掛機。",
+            "score": {
+              "yang_chenxiao": 3,
+              "lu_taibai": -1
+            },
+            "scoreReason": "遊戲化救場最貼近楊晨霄。"
+          },
+          {
+            "id": "m10_d",
+            "text": "看誰最慌，先把他拉到隊伍裡。",
+            "score": {
+              "he_zhao": 2,
+              "yang_chenxiao": 2,
+              "lu_taibai": 1
+            },
+            "scoreReason": "拉人回隊伍偏何昭與楊晨霄，也有陸太白的照看。"
+          }
+        ]
+      },
+      {
+        "id": "m11",
+        "question": "訊號裡跑進一隻親人的小狗，你第一反應是？",
+        "options": [
+          {
+            "id": "m11_a",
+            "text": "立刻把牠納入組織，給牠一個很威風的稱號。",
+            "score": {
+              "he_zhao": 3,
+              "yang_chenxiao": 2,
+              "lu_taibai": -1
+            },
+            "scoreReason": "幫主式命名和中二組織感強烈貼近何昭，也符合楊晨霄。"
+          },
+          {
+            "id": "m11_b",
+            "text": "拿牠當新隊友，順手設計一堆奇怪任務。",
+            "score": {
+              "yang_chenxiao": 3,
+              "he_zhao": 1
+            },
+            "scoreReason": "玩鬧、任務和遊戲感貼近楊晨霄。"
+          },
+          {
+            "id": "m11_c",
+            "text": "有點怕弄髒或失控，但如果大家喜歡，我會慢慢靠近。",
+            "score": {
+              "lu_taibai": 3,
+              "he_zhao": -1
+            },
+            "scoreReason": "謹慎、慢慢靠近貼近陸太白。"
+          },
+          {
+            "id": "m11_d",
+            "text": "嘴上說麻煩，最後還是會陪大家照顧牠。",
+            "score": {
+              "lu_taibai": 2,
+              "yang_chenxiao": 2,
+              "he_zhao": 1
+            },
+            "scoreReason": "口嫌體正直的陪伴三位皆可，偏陸太白與楊晨霄。"
+          }
+        ]
+      },
+      {
+        "id": "m12",
+        "question": "期末前的自習室只剩一盞燈，你比較像哪種人？",
+        "options": [
+          {
+            "id": "m12_a",
+            "text": "把重點整理成筆記，順便給朋友補一遍。",
+            "score": {
+              "lu_taibai": 3,
+              "he_zhao": -1
+            },
+            "scoreReason": "學霸、筆記、補習強烈貼近陸太白。"
+          },
+          {
+            "id": "m12_b",
+            "text": "不想坐太久，背不下來就出去動一動再回來。",
+            "score": {
+              "he_zhao": 3,
+              "lu_taibai": -1
+            },
+            "scoreReason": "運動式學習和身體節奏貼近何昭。"
+          },
+          {
+            "id": "m12_c",
+            "text": "把知識點做成遊戲或口訣，不好玩我真的學不下去。",
+            "score": {
+              "yang_chenxiao": 3,
+              "lu_taibai": -1
+            },
+            "scoreReason": "遊戲化學習最貼近楊晨霄。"
+          },
+          {
+            "id": "m12_d",
+            "text": "看書可以，但我更想知道書外面的世界是什麼樣子。",
+            "score": {
+              "lu_taibai": 3,
+              "he_zhao": 1
+            },
+            "scoreReason": "書本之外的世界是陸太白的重要辨識點。"
+          }
+        ]
+      }
+    ]
+  },
+  "percentageRule": {
+    "name": "角色匹配度 / 頻率共振值",
+    "formula": "matchPercent = Math.round(rawScore / maxScore * 100)",
+    "isShareOfTotal": false,
+    "sumToHundred": false,
+    "allowBelowZero": true,
+    "allowAboveHundred": true,
+    "rounding": "四捨五入到整數",
+    "sort": "依匹配度由高到低排序",
+    "maxScoreDefinition": "正式採用每位角色 maxScore = 18 作為滿頻共振基準，而不是題庫絕對封頂。rawScore 可能超過 18，因此結果允許超過 100%；rawScore 也可能低於 0，因此結果允許低於 0%。absoluteMaxScore / absoluteMinScore 只供檢查題庫真實可達範圍。",
+    "negativeDisplay": [
+      "頻率偏離｜{{percent}}%",
+      "與此角色頻率相斥｜{{percent}}%"
+    ],
+    "positiveDisplay": [
+      "頻率共振值｜{{percent}}%",
+      "角色匹配度｜{{percent}}%"
+    ],
+    "genderFiltering": "正式網頁採男女分開題庫與強制男女分流。女角題庫只計算夏瀅溪、沈思憶、葉瓊；男角題庫只計算楊晨霄、何昭、陸太白。",
+    "displayNaming": "前台可使用「頻率共振值」或「角色匹配度」。此百分比不是占比型百分比，不要求所有角色加總為 100%。"
+  },
+  "visualDirection": {
+    "coreMood": "黑金電台外框融合藍白晴空、校園夏日、青綠樹影與青春回憶感。",
+    "keywords": [
+      "好劇好散推理館",
+      "聚散電台",
+      "The Truth Frequency",
+      "—— 今夜，真相屬於你。 ——",
+      "ON AIR",
+      "頻率掃描",
+      "聲波",
+      "訊號接入",
+      "黑金電台質感"
+    ],
+    "palette": {
+      "brandBlack": "#080807",
+      "radioGold": "#D8B46A",
+      "summerSky": "#67AEEB",
+      "cloudWhite": "#F4F8FF",
+      "leafGreen": "#2F7D68",
+      "schoolBlue": "#315CA8",
+      "softPink": "#F2B8C6"
+    },
+    "texture": "黑金儀表板、細線聲波、頻譜刻度、校園藍天與樹影霧化背景。",
+    "layoutNotes": "主封面只用於首頁或主視覺；角色封面只用於結果頁或角色相關區塊。主圖 object-fit: contain，模糊背景可同圖放大，但主圖不可裁切或變形。"
+  },
+  "music": [
+    {
+      "file": "assets/bgm-main.m4a",
+      "role": "主 BGM",
+      "durationSeconds": 257,
+      "suggestedUse": "全站主 BGM，輕青春與日常感。",
+      "playbackRule": "音樂預設開啟；玩家可以手動關閉；如果瀏覽器阻擋自動播放，第一次互動後播放。"
+    },
+    {
+      "file": "assets/bgm-backup.mp3",
+      "role": "備用 BGM",
+      "durationSeconds": 309,
+      "suggestedUse": "備用音樂，暫不做分頁切換。"
+    }
+  ],
+  "assetRules": {
+    "mainCover": {
+      "file": "assets/cover.png",
+      "use": "首頁或主視覺",
+      "fit": "object-fit: contain",
+      "note": "不可裁切、不可變形；可建立同圖放大模糊背景層。"
+    },
+    "roleCovers": {
+      "files": [
+        "assets/xia-yingxi.png",
+        "assets/shen-siyi.png",
+        "assets/ye-qiong.png",
+        "assets/yang-chenxiao.png",
+        "assets/he-zhao.png",
+        "assets/lu-taibai.png"
+      ],
+      "use": "結果頁或角色相關區塊",
+      "fit": "object-fit: contain",
+      "note": "不可裁切、不可變形；角色圖不混用為主封面。"
+    }
+  },
+  "pageStructure": [
+    "Loading / 訊號接入頁",
+    "Home / 首頁",
+    "Gender / 性別選擇頁",
+    "Quiz / 題目頁",
+    "Result / 結果頁",
+    "一鍵複製結果",
+    "重新測驗"
+  ]
+}

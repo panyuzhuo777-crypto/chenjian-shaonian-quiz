@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>《她在塵間遇見少年》角色心測｜聚散電台</title>
+    <meta
+      name="description"
+      content="好劇好散推理館｜聚散電台《她在塵間遇見少年》角色頻率心測"
+    />
+    <link rel="icon" href="data:," />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body data-screen="loading">
+    <audio id="bgm" src="assets/bgm-main.m4a" preload="auto" loop></audio>
+
+    <main class="app-shell">
+      <button
+        id="musicToggleGlobal"
+        class="ghost-button music-toggle floating-music"
+        type="button"
+        aria-pressed="true"
+      >
+        ON AIR
+      </button>
+
+      <section id="loading" class="screen screen-active loading-screen" aria-live="polite">
+        <div class="radio-mark">
+          <span class="onair-dot"></span>
+          <span>ON AIR</span>
+        </div>
+        <div class="loading-orbit" aria-hidden="true">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+        <p class="eyebrow">聚散電台｜The Truth Frequency</p>
+        <h1>訊號接入中</h1>
+        <p class="muted">正在掃描你的塵間頻率...</p>
+        <div class="scan-line" aria-hidden="true"></div>
+      </section>
+
+      <section id="home" class="screen home-screen">
+        <div class="topbar">
+          <div class="brand-block">
+            <span class="brand-title">好劇好散推理館</span>
+            <span class="brand-sub">The Truth Frequency</span>
+          </div>
+          <button id="musicToggleHome" class="ghost-button music-toggle" type="button">ON AIR</button>
+        </div>
+
+        <div class="hero-layout">
+          <div class="cover-stage">
+            <img class="cover-blur" src="assets/cover.png" alt="" aria-hidden="true" />
+            <img class="cover-main" src="assets/cover.png" alt="《她在塵間遇見少年》劇本封面" />
+          </div>
+
+          <div class="home-copy">
+            <div class="radio-console" aria-label="聚散電台訊號面板">
+              <div class="radio-console-head">
+                <div class="radio-mark">
+                  <span class="onair-dot"></span>
+                  <span>ON AIR</span>
+                </div>
+                <span class="frequency-code">FM 88.8</span>
+              </div>
+              <div class="wave-bars" aria-hidden="true">
+                <span></span>
+                <span></span>
+                <span></span>
+                <span></span>
+                <span></span>
+                <span></span>
+                <span></span>
+                <span></span>
+              </div>
+            </div>
+            <p class="eyebrow">聚散電台｜塵間頻率接入中</p>
+            <h1 class="home-title">
+              <span class="title-main">她在塵間遇見少年</span>
+              <span class="title-sub">角色心測</span>
+            </h1>
+            <p class="signal-tag">SIGNAL CONNECTING｜The Truth Frequency</p>
+            <p class="lead">
+              把頻率調回那個盛夏。聽見你的情緒聲波，接收最接近你的角色訊號。
+            </p>
+            <p class="truth-line">—— 今夜，真相屬於你。 ——</p>
+            <button id="startBtn" class="primary-button" type="button">開始心測</button>
+          </div>
+        </div>
+      </section>
+
+      <section id="gender" class="screen gender-screen">
+        <div class="panel">
+          <p class="eyebrow">SIGNAL ROUTING</p>
+          <h2>請選擇你的接收頻道</h2>
+          <p class="muted">請選擇你此刻想接入的頻道，聚散電台將為你搜尋最靠近的塵間頻率。</p>
+          <div class="gender-grid">
+            <button class="gender-card" type="button" data-gender="female">
+              <span>女生頻道</span>
+              <strong>夏瀅溪｜沈思憶｜葉瓊</strong>
+            </button>
+            <button class="gender-card" type="button" data-gender="male">
+              <span>男生頻道</span>
+              <strong>楊晨霄｜何昭｜陸太白</strong>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <section id="quiz" class="screen quiz-screen">
+        <div class="quiz-card">
+          <div class="quiz-meta">
+            <span id="questionCounter">第 01 段訊號</span>
+            <span>SIGNAL RECEIVING</span>
+          </div>
+          <div class="progress-track" aria-hidden="true">
+            <div id="progressFill" class="progress-fill"></div>
+          </div>
+          <p class="eyebrow">情緒頻率掃描中</p>
+          <h2 id="questionText">請選擇你的塵間頻率</h2>
+          <div id="optionsList" class="options-list"></div>
+          <div class="quiz-actions">
+            <button id="prevBtn" class="ghost-button" type="button">上一題</button>
+            <button id="restartQuizBtn" class="ghost-button" type="button">重新測驗</button>
+          </div>
+        </div>
+      </section>
+
+      <section id="result" class="screen result-screen">
+        <div class="result-card">
+          <div class="result-hero">
+            <div class="role-image-wrap">
+              <img id="roleBlur" class="role-blur" alt="" aria-hidden="true" />
+              <img id="roleImage" class="role-image" alt="" />
+            </div>
+            <div class="result-copy">
+              <p class="eyebrow">頻率掃描完成</p>
+              <h2 id="resultTitle">你接收到的是...</h2>
+              <p id="tieNotice" class="tie-notice hidden">雙頻率共振：最高頻率出現並列。</p>
+              <div id="topPercent" class="top-percent">頻率共振值｜0%</div>
+              <p id="resultText" class="result-text"></p>
+            </div>
+          </div>
+
+          <div class="ranking-section">
+            <h3>同性別角色頻率排行</h3>
+            <div id="rankingList" class="ranking-list"></div>
+          </div>
+
+          <div class="result-actions">
+            <button id="copyBtn" class="primary-button" type="button">一鍵複製結果</button>
+            <button id="restartBtn" class="ghost-button" type="button">重新測驗</button>
+          </div>
+          <p id="copyStatus" class="copy-status" aria-live="polite"></p>
+        </div>
+      </section>
+
+      <section id="error" class="screen error-screen">
+        <div class="panel">
+          <p class="eyebrow">SIGNAL LOST</p>
+          <h2>資料載入失敗</h2>
+          <p class="muted">請確認 `quiz.json` 與 assets 資料夾位於同一目錄，並用本地伺服器開啟。</p>
+        </div>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
